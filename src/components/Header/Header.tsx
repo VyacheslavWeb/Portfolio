@@ -12,16 +12,16 @@ export const Header = () => {
                     <nav className="header__nav">
                         <ul className="header__list">
                             <li className={`header__item ${window.location.pathname === "/" ? "current" : ""}`}>
-                                <NavLink to="/">Главная</NavLink>
+                                <a href="/#hero">Главная</a>
                             </li>
                             <li className={`header__item ${window.location.pathname === "/#services" ? "current" : ""}`}>
-                                <NavLink to="/#services">Услуги</NavLink>
+                                <a href="/#services">Услуги</a>
                             </li>
                             <li className={`header__item ${window.location.pathname === "/#projects" ? "current" : ""}`}>
-                                <NavLink to="/#projects">Проекты</NavLink>
+                                <a href="/#projects">Проекты</a>
                             </li>
                             <li className={`header__item ${window.location.pathname === "/#contacts" ? "current" : ""}`}>
-                                <NavLink to="/#contacts">Контакты</NavLink>
+                                <a href="/#contacts">Контакты</a>
                             </li>
                         </ul>
                     </nav>
