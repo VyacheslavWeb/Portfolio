@@ -1,0 +1,10 @@
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 40px;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #FD6F00, #E46400);
+    font-weight: 700;
+    color: #fff;
+}

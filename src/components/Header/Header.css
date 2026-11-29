@@ -1,0 +1,33 @@
+.header {
+    padding: 30px;
+}
+
+.header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.header__logo {
+    font-size: 30px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #FA6E00, #E60026);
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.header__list {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.header__item > a {
+    font-weight: 700;
+}
+
+.header__item.current > a {
+    color: #FD6F00;
+}
