@@ -11,7 +11,7 @@ export const Footer = () => {
                 <div className="footer__inner">
                     <NavLink className="header__logo" to="/">Freelancer Portfolio</NavLink>
 
-                    <nav className="header__nav">
+                    <nav className="footer__nav">
                         <ul className="header__list">
                             <li className={`header__item ${window.location.pathname === "/" ? "current" : ""}`}>
                                 <a href="/#hero">Главная</a>

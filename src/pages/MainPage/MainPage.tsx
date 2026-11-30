@@ -1,10 +1,10 @@
-import { Btn } from "../../components/Btn/Btn";
-import tick from "../../assets/img/MainPage/Services/tick.svg";
-import tick_white from "../../assets/img/MainPage/Services/tick_white.svg";
-import "./MainPage.css";
-import { useState } from "react";
 import { projectsList } from "../../assets/data/projectsList";
+import { Btn } from "../../components/Btn/Btn";
 import { Link } from "react-router-dom";
+import { useState } from "react";
+import tick_white from "../../assets/img/MainPage/Services/tick_white.svg";
+import tick from "../../assets/img/MainPage/Services/tick.svg";
+import "./MainPage.css";
 
 export const MainPage = () => {
     const [projectTab, setProjectTab] = useState<"htmlCssJs" | "react" | "tildaWp" | "vibecoding" | "webDesign">("htmlCssJs");
@@ -41,7 +41,7 @@ export const MainPage = () => {
                             <div className="main-page-hero__divider"></div>
                             <div className="main-page-hero__stat">
                                 <span className="main-page-hero__stat-value">от 500₽</span>
-                                <span className="main-page-hero__stat-text">Стоимость услуг</span>
+                                <span className="main-page-hero__stat-text">Услуги</span>
                             </div>
                         </div>
                     </div>
