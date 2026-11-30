@@ -8,3 +8,16 @@
     font-weight: 700;
     color: #fff;
 }
+
+@media (max-width: 1200px) {
+    .btn {
+        font-size: 18px;
+        padding: 10px 30px;
+    }
+}
+
+@media (max-width: 640px) {
+    .btn {
+        font-size: 16px;
+    }
+}

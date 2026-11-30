@@ -21,7 +21,7 @@
 .header__list {
     display: flex;
     align-items: center;
-    gap: 60px;
+    gap: 32px;
 }
 
 .header__item > a {
@@ -30,4 +30,42 @@
 
 .header__item.current > a {
     color: #FD6F00;
+}
+
+@media (max-width: 1200px) {
+    .header__logo {
+        font-size: 26px;
+    }
+
+    .header__list {
+        gap: 24px;
+    }
+
+    .header__item > a {
+        font-size: 18px;
+        font-weight: 600;
+    }
+}
+
+@media (max-width: 960px) {
+    .header__nav {
+        display: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .header__logo {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 20px 0;
+    }
+
+    .header__inner {
+        flex-direction: column;
+        gap: 12px;
+    }
 }

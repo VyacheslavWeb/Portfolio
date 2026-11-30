@@ -2,8 +2,12 @@ import { Btn } from "../../components/Btn/Btn";
 import tick from "../../assets/img/MainPage/Services/tick.svg";
 import tick_white from "../../assets/img/MainPage/Services/tick_white.svg";
 import "./MainPage.css";
+import { useState } from "react";
+import { projectsList } from "../../assets/data/projectsList";
+import { Link } from "react-router-dom";
 
 export const MainPage = () => {
+    const [projectTab, setProjectTab] = useState<"htmlCssJs" | "react" | "tildaWp" | "vibecoding" | "webDesign">("htmlCssJs");
     return (
         <div className="main-page">
             <section className="main-page-hero" id="hero">
@@ -70,21 +74,47 @@ export const MainPage = () => {
                             <li className="main-page-services__item">
                                 <img className="main-page-services__item-img" src={tick} alt="Галочка" />
                                 <img className="main-page-services__item-white-img" src={tick_white} alt="Галочка" />
-                                <h3 className="main-page-services__item-title">Верстка по макету</h3>
-                                <p className="main-page-services__item-text">Сверстаю сайт до 10 блоков по макету в Figma/PSD с адаптивом под мобильные устройства на HTML/CSS/JS.</p>
+                                <h3 className="main-page-services__item-title">Редизайн сайта</h3>
+                                <p className="main-page-services__item-text">Сделаю обновление сайта: создам новый продающий дизайн и выполню качественную вёрстку.</p>
                             </li>
                             <li className="main-page-services__item">
                                 <img className="main-page-services__item-img" src={tick} alt="Галочка" />
                                 <img className="main-page-services__item-white-img" src={tick_white} alt="Галочка" />
-                                <h3 className="main-page-services__item-title">Доработка сайта</h3>
-                                <p className="main-page-services__item-text">Доработаю сайт: исправлю баги и ошибки, добавлю желаемый функционал.</p>
+                                <h3 className="main-page-services__item-title">Написание функционала</h3>
+                                <p className="main-page-services__item-text">Создам любой функционал на вашем сайте: слайдеры, аккордеоны, формы и т.д.</p>
                             </li>
                             <li className="main-page-services__item">
                                 <img className="main-page-services__item-img" src={tick} alt="Галочка" />
                                 <img className="main-page-services__item-white-img" src={tick_white} alt="Галочка" />
-                                <h3 className="main-page-services__item-title">Создание сайта под ключ</h3>
-                                <p className="main-page-services__item-text">Создам сайт под ключ: от продающего дизайна до верстки и посадки на CMS</p>
+                                <h3 className="main-page-services__item-title">Интеграция с Backend</h3>
+                                <p className="main-page-services__item-text">Интегрирую любой API в ваш проект и настрою корректную работу.</p>
                             </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section className="main-page-projects" id="projects">
+                <div className="container">
+                    <div className="main-page-projects__inner">
+                        <h2 className="main-page-projects__title">Проекты</h2>
+                        <ul className="main-page-projects__tabs">
+                            <li className={`main-page-projects__tab ${projectTab === "htmlCssJs" ? "current" : ""}`} onClick={() => setProjectTab("htmlCssJs")}>Верстка</li>
+                            <li className={`main-page-projects__tab ${projectTab === "react" ? "current" : ""}`} onClick={() => setProjectTab("react")}>React</li>
+                            <li className={`main-page-projects__tab ${projectTab === "tildaWp" ? "current" : ""}`} onClick={() => setProjectTab("tildaWp")}>Tilda/WordPress</li>
+                            <li className={`main-page-projects__tab ${projectTab === "vibecoding" ? "current" : ""}`} onClick={() => setProjectTab("vibecoding")}>Вайбкодинг (ИИ)</li>
+                            <li className={`main-page-projects__tab ${projectTab === "webDesign" ? "current" : ""}`} onClick={() => setProjectTab("webDesign")}>Веб-Дизайн</li>
+                        </ul>
+                        <ul className="main-page-projects__list">
+                            {projectsList.filter(project => project.id.includes(projectTab)).map(project => (
+                                <li className="main-page-projects__item">
+                                    <Link className="main-page-projects__item-link" to={`/projects/${project.id}`}>
+                                        <img className="main-page-projects__item-img" src={project.img} alt={project.title} />
+                                    </Link>
+                                    <div className="main-page-projects__item-content">
+                                        <h3 className="main-page-projects__item-title">{project.title}</h3>
+                                    </div>
+                                </li>
+                            ))}
                         </ul>
                     </div>
                 </div>
