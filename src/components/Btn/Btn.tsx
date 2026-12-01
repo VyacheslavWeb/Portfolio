@@ -1,7 +1,7 @@
 import "./Btn.css";
 
-export const Btn = ({ text, link }: { text: string, link: string }) => {
+export const Btn = ({ text, link, target }: { text: string, link: string, target: string }) => {
     return (
-        <a className="btn" href={link}>{text}</a>
+        <a className="btn" href={link} target={target}>{text}</a>
     );
 };

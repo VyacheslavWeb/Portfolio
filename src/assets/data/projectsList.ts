@@ -1,4 +1,6 @@
 import keithston from "../img/MainPage/Projects/keithston.png";
+import realtime_weather_app from "../img/MainPage/Projects/realtime_weather_app.jpg";
+import blanchard from "../img/MainPage/Projects/blanchard.jpg";
 
 export const projectsList: IProject[] = [
     {
@@ -8,6 +10,22 @@ export const projectsList: IProject[] = [
         img: keithston,
         githubLink: "https://github.com/vyacheslavweb/Keithston",
         liveSiteLink: "https://vyacheslavweb.github.io/Keithston/",
+    },
+    {
+        id: "htmlCssJs-2",
+        title: "Realtime Weather App",
+        text: "Одностраничное приложение для просмотра погоды по городам с реальными данными. Сделан на JavaScript, API.",
+        img: realtime_weather_app,
+        githubLink: "https://github.com/vyacheslavweb/Realtime-Weather-App",
+        liveSiteLink: "https://vyacheslavweb.github.io/Realtime-Weather-App/",
+    },
+    {
+        id: "htmlCssJs-3",
+        title: "Blanchard",
+        text: "Одностраничный сайт картинной галереи. Сделан на HTML, CSS, Figma.",
+        img: blanchard,
+        githubLink: "https://github.com/vyacheslavweb/Blanchard",
+        liveSiteLink: "https://vyacheslavweb.github.io/Blanchard/",
     },
 ];
 

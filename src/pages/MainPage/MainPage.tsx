@@ -8,6 +8,7 @@ import "./MainPage.css";
 
 export const MainPage = () => {
     const [projectTab, setProjectTab] = useState<"htmlCssJs" | "react" | "tildaWp" | "vibecoding" | "webDesign">("htmlCssJs");
+    
     return (
         <div className="main-page">
             <section className="main-page-hero" id="hero">
@@ -24,7 +25,7 @@ export const MainPage = () => {
                                 Гарантирую качественное выполнение заказа и соблюдение сроков.
                             </p>
                             <div className="main-page-hero__btns">
-                                <Btn text="Посмотреть проекты" link="/#projects" />
+                                <Btn text="Посмотреть проекты" link="/#projects" target="" />
                                 <a className="main-page-hero__kwork-link" href="https://kwork.ru/user/vyacheslav2004cher" target="_blank">Сделать заказ на Kwork</a>
                             </div>
                         </div>

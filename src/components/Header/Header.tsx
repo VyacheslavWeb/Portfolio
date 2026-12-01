@@ -26,7 +26,7 @@ export const Header = () => {
                         </ul>
                     </nav>
 
-                    <Btn text="Позвонить мне" link="tel:+79130846472" />
+                    <Btn text="Позвонить мне" link="tel:+79130846472" target="" />
                 </div>
             </div>
         </header>
