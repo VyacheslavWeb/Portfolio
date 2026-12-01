@@ -16,6 +16,20 @@ import fashion from "../img/MainPage/Projects/fashion.png";
 import lapkivet from "../img/MainPage/Projects/lapkivet.png";
 import autolaw from "../img/MainPage/Projects/autolaw.png";
 import darex_house from "../img/MainPage/Projects/darex_house.png";
+import zaymberu from "../img/MainPage/Projects/zaymberu.png";
+import english_man from "../img/MainPage/Projects/english_man.png";
+import morrow from "../img/MainPage/Projects/morrow.png";
+import hotel from "../img/MainPage/Projects/hotel.png";
+import mdr from "../img/MainPage/Projects/mdr.png"; 
+import whoosh from "../img/MainPage/Projects/whoosh.png";
+import perfume_mode from "../img/MainPage/Projects/perfume_mode.png";
+import nft_go from "../img/MainPage/Projects/nft_go.png";
+import designer_portfolio from "../img/MainPage/Projects/designer_portfolio.png";
+import samsung from "../img/MainPage/Projects/samsung.png";
+import fabel_and_folio from "../img/MainPage/Projects/fabel_and_folio.png";
+import vk_marusya from "../img/MainPage/Projects/vk_marusya.png";
+import spotify_2_0 from "../img/MainPage/Projects/spotify_2_0.png";
+import meals_app from "../img/MainPage/Projects/meals_app.png";
 
 export const projectsList: IProject[] = [
     // htmlCssJs
@@ -92,6 +106,32 @@ export const projectsList: IProject[] = [
         liveSiteLink: "https://vyacheslavweb.github.io/InkHouse/",
     },
 
+    // react
+    {
+        id: "react-1",
+        title: "VK Marusya",
+        text: "Многостраничный сайт с фильмами. Сделан на ReactJS, Typescript, Redux.",
+        img: vk_marusya,
+        githubLink: "https://github.com/vyacheslavweb/VK-Marusya",
+        liveSiteLink: "https://vyacheslavweb.github.io/VK-Marusya/",
+    },
+    {
+        id: "react-2",
+        title: "Spotify 2.0",
+        text: "Одностраничный сайт-аналог Spotify. Сделан на ReactJS, MobX, Typescript, Vite, Sass.",
+        img: spotify_2_0,
+        githubLink: "https://github.com/vyacheslavweb/Spotify-2.0",
+        liveSiteLink: "https://vyacheslavweb.github.io/Spotify-2.0/",
+    },
+    {
+        id: "react-3",
+        title: "Meals App",
+        text: "Одностраничный сайт для поиска блюд по названию, первой букве и ингредиентам. Сделан на ReactJS, Redux, TypeScript, Vite, Tailwind CSS.",
+        img: meals_app,
+        githubLink: "https://github.com/vyacheslavweb/Meals-App",
+        liveSiteLink: "https://vyacheslavweb.github.io/Meals-App/",
+    },
+
     // tildaWp
     {
         id: "tildaWp-1",
@@ -135,7 +175,6 @@ export const projectsList: IProject[] = [
         img: fashion,
         liveSiteLink: "https://chereshniuk.tilda.ws/fashion",
     },
-
     {
         id: "tildaWp-7",
         title: "LapkiVet",
@@ -156,6 +195,87 @@ export const projectsList: IProject[] = [
         text: "Сайт строительной компании. Сделан на Tilda.",
         img: darex_house,
         liveSiteLink: "https://chereshniuk.tilda.ws/darex-house",
+    },
+
+    // vibecoding
+    {
+        id: "vibecoding-1",
+        title: "ЗаймБеру",
+        text: "Многостраничный сайт компании ЗаймБеру. Сделан на Архитект AI.",
+        img: zaymberu,
+        liveSiteLink: "https://zaymberu.arkhitekt.site/",
+    },
+    {
+        id: "vibecoding-2",
+        title: "EnglishMan",
+        text: "Одностраничный сайт языковой школы EnglishMan. Сделан на Poehali AI.",
+        img: english_man,
+        liveSiteLink: "https://language-school-site.poehali.ws/",
+    },
+
+    // webDesign
+    {
+        id: "webDesign-1",
+        title: "Morrow",
+        text: "Макет сайта кофейни. Сделан в Figma.",
+        img: morrow,
+        liveSiteLink: "https://www.figma.com/make/Zx3wlVkOdV7gCGmxZGPtsK/Coffee-Shop-Website-Template?p=f&t=Ft3KgKC8mbiZAvsZ-0&fullscreen=1",
+    },
+    {
+        id: "webDesign-2",
+        title: "Отель",
+        text: "Макет сайта отеля. Сделан в Figma.",
+        img: hotel,
+        liveSiteLink: "https://www.figma.com/proto/9ADBh3hkY5b6vS9ZVhHTP0/Макет--Copy-?node-id=2014-2&p=f&t=lBZf9MGcrPN7MnaH-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-3",
+        title: "MDR",
+        text: "Макет первого экрана сайта производителя дронов. Сделан на Figma.",
+        img: mdr,
+        liveSiteLink: "https://www.figma.com/proto/y2kUZQQOY6aaqXKD0nbwtO/MDR?node-id=2-3&p=f&t=mbUSGS4P7xitSICm-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-4",
+        title: "Whoosh",
+        text: "Макет первого экрана сайта по продаже фенов Whoosh. Сделан на Figma.",
+        img: whoosh,
+        liveSiteLink: "https://www.figma.com/proto/CUueYlfm4YhGMXwKXfhFRn/Whoosh?node-id=1-3&p=f&t=VA5iSYKo6N6SoLdl-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-5",
+        title: "Perfume Mode",
+        text: "Макет первого экрана сайта по продаже духов. Сделан на Figma.",
+        img: perfume_mode,
+        liveSiteLink: "https://www.figma.com/proto/R4b17B55knXIdUl4Mb0XFT/PERFUME-MODE?node-id=0-1&p=f&t=Q5AZALjNPlhGCvRy-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-6",
+        title: "NFT Go",
+        text: "Макет первого экрана сайта NFT-маркета. Сделан на Figma.",
+        img: nft_go,
+        liveSiteLink: "https://www.figma.com/proto/rJF3Twpwa6EGvEvikm8qub/NFTGO?node-id=1-2&t=ecNiy5INaqAbl0tU-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-7",
+        title: "Designer Portfolio",
+        text: "Макет моего портфолио веб-дизайнера. Сделан в Figma.",
+        img: designer_portfolio,
+        liveSiteLink: "https://www.figma.com/proto/iCCvu3PyjEktP4yuGunBh6/Designer-Portfolio?node-id=1-2&p=f&t=nLoEGBacwKuVm9gp-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-8",
+        title: "Samsung",
+        text: "Макет первого блока сайта по продаже телефонов. Сделан на Figma.",
+        img: samsung,
+        liveSiteLink: "https://www.figma.com/proto/J6qmLmg1u1dMtHN9I69Ysf/Samsung?node-id=1-2&t=mGKjiAPO6EVnxuq1-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-9",
+        title: "Fable & Folio",
+        text: "Макет сайта по продаже английских книг. Сделан на Figma.",
+        img: fabel_and_folio,
+        liveSiteLink: "https://www.figma.com/make/LPoSidEUx0BLsVbgNmBgpg/English-Bookshop-Website-Template?code-node-id=0-6&p=f&t=9B5GoMLk23swjpm8-0&fullscreen=1",
     },
 ];
 

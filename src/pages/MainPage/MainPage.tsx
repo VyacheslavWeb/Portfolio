@@ -8,7 +8,8 @@ import "./MainPage.css";
 
 export const MainPage = () => {
     const [projectTab, setProjectTab] = useState<"htmlCssJs" | "react" | "tildaWp" | "vibecoding" | "webDesign">("htmlCssJs");
-    
+    console.log(projectsList.length);
+
     return (
         <div className="main-page">
             <section className="main-page-hero" id="hero">
