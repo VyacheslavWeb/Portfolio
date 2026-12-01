@@ -7,21 +7,21 @@ export const Header = () => {
         <header className="header">
             <div className="container">
                 <div className="header__inner">
-                    <NavLink className="header__logo" to="/">Freelancer Portfolio</NavLink>
+                    <NavLink className="header__logo" to="/Portfolio/">Freelancer Portfolio</NavLink>
 
                     <nav className="header__nav">
                         <ul className="header__list">
                             <li className={`header__item ${window.location.pathname === "/" ? "current" : ""}`}>
-                                <a href="/#hero">Главная</a>
+                                <a href="/Portfolio/#hero">Главная</a>
                             </li>
                             <li className={`header__item ${window.location.pathname === "/#services" ? "current" : ""}`}>
-                                <a href="/#services">Услуги</a>
+                                <a href="/Portfolio/#services">Услуги</a>
                             </li>
                             <li className={`header__item ${window.location.pathname === "/#projects" ? "current" : ""}`}>
-                                <a href="/#projects">Проекты</a>
+                                <a href="/Portfolio/#projects">Проекты</a>
                             </li>
                             <li className={`header__item ${window.location.pathname === "/#contacts" ? "current" : ""}`}>
-                                <a href="/#contacts">Контакты</a>
+                                <a href="/Portfolio/#contacts">Контакты</a>
                             </li>
                         </ul>
                     </nav>

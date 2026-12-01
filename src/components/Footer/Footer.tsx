@@ -9,31 +9,31 @@ export const Footer = () => {
         <footer className="footer" id="contacts">
             <div className="container">
                 <div className="footer__inner">
-                    <NavLink className="header__logo" to="/">Freelancer Portfolio</NavLink>
+                    <NavLink className="header__logo" to="/Portfolio/">Freelancer Portfolio</NavLink>
 
                     <nav className="footer__nav">
                         <ul className="header__list">
                             <li className={`header__item ${window.location.pathname === "/" ? "current" : ""}`}>
-                                <a href="/#hero">Главная</a>
+                                <a href="/Portfolio/#hero">Главная</a>
                             </li>
                             <li className={`header__item ${window.location.pathname === "/#services" ? "current" : ""}`}>
-                                <a href="/#services">Услуги</a>
+                                <a href="/Portfolio/#services">Услуги</a>
                             </li>
                             <li className={`header__item ${window.location.pathname === "/#projects" ? "current" : ""}`}>
-                                <a href="/#projects">Проекты</a>
+                                <a href="/Portfolio/#projects">Проекты</a>
                             </li>
                             <li className={`header__item ${window.location.pathname === "/#contacts" ? "current" : ""}`}>
-                                <a href="/#contacts">Контакты</a>
+                                <a href="/Portfolio/#contacts">Контакты</a>
                             </li>
                         </ul>
                     </nav>
 
                     <div className="footer__contacts">
-                        <a className="footer__contact" href="mailto:vyacheslav2004cher@yandex.ru">
+                        <a className="footer__contact" href="mailto:vyacheslav2004cher@yandex.ru" target="_blank">
                             <img src={mail} alt="Почта" />
                             vyacheslav2004cher@yandex.ru
                         </a>
-                        <a className="footer__contact" href="https://t.me/chereshniukweb">
+                        <a className="footer__contact" href="https://t.me/chereshniukweb" target="_blank">
                             <img src={tg} alt="Телеграм" />
                             @chereshniukweb
                         </a>

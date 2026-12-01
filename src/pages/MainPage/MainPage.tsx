@@ -25,7 +25,7 @@ export const MainPage = () => {
                                 Гарантирую качественное выполнение заказа и соблюдение сроков.
                             </p>
                             <div className="main-page-hero__btns">
-                                <Btn text="Посмотреть проекты" link="/#projects" target="" />
+                                <Btn text="Посмотреть проекты" link="/Portfolio/#projects" target="" />
                                 <a className="main-page-hero__kwork-link" href="https://kwork.ru/user/vyacheslav2004cher" target="_blank">Сделать заказ на Kwork</a>
                             </div>
                         </div>
@@ -108,7 +108,7 @@ export const MainPage = () => {
                         <ul className="main-page-projects__list">
                             {projectsList.filter(project => project.id.includes(projectTab)).map(project => (
                                 <li className="main-page-projects__item">
-                                    <Link className="main-page-projects__item-link" to={`/projects/${project.id}`}>
+                                    <Link className="main-page-projects__item-link" to={`/Portfolio/projects/${project.id}`}>
                                         <img className="main-page-projects__item-img" src={project.img} alt={project.title} />
                                     </Link>
                                     <div className="main-page-projects__item-content">
