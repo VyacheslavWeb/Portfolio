@@ -11,8 +11,8 @@ function App() {
       <Header />
 
       <Routes>
-        <Route path="/" element={<MainPage />} />
-        <Route path="/projects/:id" element={<ProjectPage />} />
+        <Route path="/Portfolio/" element={<MainPage />} />
+        <Route path="/Portfolio/projects/:id" element={<ProjectPage />} />
       </Routes>
 
       <Footer />
