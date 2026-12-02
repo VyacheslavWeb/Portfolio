@@ -40,6 +40,12 @@ import coca from "../img/MainPage/Projects/coca.png";
 import nordica_residence from "../img/MainPage/Projects/nordica_residence.png";
 import magazin_sushi_pizza from "../img/MainPage/Projects/magazin_sushi_pizza.png";
 import dances from "../img/MainPage/Projects/dances.png";
+import engineer_center from "../img/MainPage/Projects/engineer_center.png";
+import stroyces from "../img/MainPage/Projects/stroyces.png";
+import crypto_maximum from "../img/MainPage/Projects/crypto_maximum.png";
+import lawyer from "../img/MainPage/Projects/lawyer.png";
+import simple from "../img/MainPage/Projects/simple.png";
+import rumtibet from "../img/MainPage/Projects/rumtibet.png";
 
 import in_work from "../img/MainPage/Projects/in_work.png";
 
@@ -140,6 +146,30 @@ export const projectsList: IProject[] = [
         img: tur_komanda,
         githubLink: "https://github.com/vyacheslavweb/TurKomanda",
         liveSiteLink: "https://vyacheslavweb.github.io/TurKomanda/",
+    },
+    {
+        id: "htmlCssJs-13",
+        title: "Правозащитник",
+        text: "Одностраничный сайт юридической компании. Сделан на HTML, CSS, Figma.",
+        img: lawyer,
+        githubLink: "https://github.com/vyacheslavweb/Lawyer",
+        liveSiteLink: "https://vyacheslavweb.github.io/Lawyer",
+    },
+    {
+        id: "htmlCssJs-14",
+        title: "Simple",
+        text: "Одностраничный сайт компании Simple. Сделан на HTML, CSS, Figma.",
+        img: simple,
+        githubLink: "https://github.com/vyacheslavweb/Simple",
+        liveSiteLink: "https://vyacheslavweb.github.io/Simple/",
+    },
+    {
+        id: "htmlCssJs-15",
+        title: "РумТибет",
+        text: "Одностраничный сайт компании по подбору туров в горы. Сделан на HTML, CSS, Figma.",
+        img: rumtibet,
+        githubLink: "https://github.com/vyacheslavweb/RumTibet",
+        liveSiteLink: "https://vyacheslavweb.github.io/RumTibet/",
     },
 
     // react
@@ -354,7 +384,6 @@ export const projectsList: IProject[] = [
         img: fabel_and_folio,
         liveSiteLink: "https://www.figma.com/make/LPoSidEUx0BLsVbgNmBgpg/English-Bookshop-Website-Template?code-node-id=0-6&p=f&t=9B5GoMLk23swjpm8-0&fullscreen=1",
     },
-
     {
         id: "webDesign-10",
         title: "Nordica Residence",
@@ -375,6 +404,27 @@ export const projectsList: IProject[] = [
         text: "Макет сайта кружка по танцам. Сделан на Figma.",
         img: dances,
         liveSiteLink: "https://www.figma.com/proto/f7WC735N3Blk3M1NxGBI2o/Танцы?node-id=3-2&p=f&t=n55ZFenZO9KExlJx-0&scaling=contain&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-13",
+        title: "Инженерный центр",
+        text: "Макет первого экрана сайта инженерного центра. Сделан на Figma.",
+        img: engineer_center,
+        liveSiteLink: "https://www.figma.com/proto/YqrThwmOJcrtdUD6sKhhBf/Heating?node-id=1-14&p=f&t=PhJLru7m5nFbrtAP-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-14",
+        title: "СТРОЙКЭС",
+        text: "Макет первого экрана сайта строительной компании. Сделан на Figma.",
+        img: stroyces,
+        liveSiteLink: "https://www.figma.com/proto/Ts8KAO5xF1ZO8smAMlMHsu/СТРОЙКЭС?node-id=1-2&p=f&t=cAXNIWiBmkORG63q-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-15",
+        title: "Crypto Maximum",
+        text: "Макет первого экрана сайта криптовалютной компании. Сделан на Figma.",
+        img: crypto_maximum,
+        liveSiteLink: "https://www.figma.com/proto/kZhO2r5SFMxJbusolzQTVC/Crypto?node-id=2-3&p=f&t=HTx0GojSHDxnQNTJ-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
     },
 ];
 
