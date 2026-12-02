@@ -176,7 +176,6 @@ export const projectsList: IProject[] = [
         githubLink: "https://github.com/vyacheslavweb/RumTibet",
         liveSiteLink: "https://vyacheslavweb.github.io/RumTibet/",
     },
-
     {
         id: "htmlCssJs-16",
         title: "Panto",
@@ -313,43 +312,42 @@ export const projectsList: IProject[] = [
         liveSiteLink: "https://chereshniuk.tilda.ws/darex-house",
     },
     {
-        id: "tildaWp-7",
+        id: "tildaWp-10",
         title: "Блеск161",
         text: "Сайт клининговой компании. Сделан на Tilda.",
         img: blesk161,
         liveSiteLink: "https://chereshniuk.tilda.ws/blesk161",
     },
     {
-        id: "tildaWp-8",
+        id: "tildaWp-11",
         title: "MegaMart",
         text: "Десктопный сайт супер-маркета. Сделан на Tilda.",
         img: megamart,
         liveSiteLink: "https://chereshniuk.tilda.ws/megamart",
     },
     {
-        id: "tildaWp-9",
+        id: "tildaWp-12",
         title: "Coca",
         text: "Многостраничный сайт компании Coca. Сделан на Tilda.",
         img: coca,
         liveSiteLink: "https://chereshniuk.tilda.ws/coca",
     },
-
     {
-        id: "tildaWp-10",
+        id: "tildaWp-13",
         title: "SOS",
         text: "Одностраничный сайт игровой студии. Сделан на Tilda.",
         img: sos,
         liveSiteLink: "https://chereshniuk.tilda.ws/sos",
     },
     {
-        id: "tildaWp-11",
+        id: "tildaWp-14",
         title: "Coral",
         text: "Одностраничный сайт интернет-магазина. Сделан на Tilda.",
         img: coral,
         liveSiteLink: "https://chereshniuk.tilda.ws/coral",
     },
     {
-        id: "tildaWp-12",
+        id: "tildaWp-15",
         title: "Rivo",
         text: "Одностраничный сайт магазина одежды. Сделан на WordPress, Elementor.",
         img: in_work,
