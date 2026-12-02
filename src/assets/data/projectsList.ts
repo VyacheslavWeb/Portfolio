@@ -30,6 +30,18 @@ import fabel_and_folio from "../img/MainPage/Projects/fabel_and_folio.png";
 import vk_marusya from "../img/MainPage/Projects/vk_marusya.png";
 import spotify_2_0 from "../img/MainPage/Projects/spotify_2_0.png";
 import meals_app from "../img/MainPage/Projects/meals_app.png";
+import bean_scene from "../img/MainPage/Projects/bean_scene.png";
+import email_to_business from "../img/MainPage/Projects/email_to_business.png";
+import tur_komanda from "../img/MainPage/Projects/tur_komanda.png";
+import crm from "../img/MainPage/Projects/crm.png";
+import blesk161 from "../img/MainPage/Projects/blesk161.png";
+import megamart from "../img/MainPage/Projects/megamart.png";
+import coca from "../img/MainPage/Projects/coca.png";
+import nordica_residence from "../img/MainPage/Projects/nordica_residence.png";
+import magazin_sushi_pizza from "../img/MainPage/Projects/magazin_sushi_pizza.png";
+import dances from "../img/MainPage/Projects/dances.png";
+
+import in_work from "../img/MainPage/Projects/in_work.png";
 
 export const projectsList: IProject[] = [
     // htmlCssJs
@@ -105,6 +117,30 @@ export const projectsList: IProject[] = [
         githubLink: "https://github.com/vyacheslavweb/InkHouse",
         liveSiteLink: "https://vyacheslavweb.github.io/InkHouse/",
     },
+    {
+        id: "htmlCssJs-10",
+        title: "Bean Scene",
+        text: "Одностраничный сайт кофейни. Сделан на HTML, CSS, Figma.",
+        img: bean_scene,
+        githubLink: "https://github.com/vyacheslavweb/Bean-Scene",
+        liveSiteLink: "https://vyacheslavweb.github.io/Bean-Scene",
+    },
+    {
+        id: "htmlCssJs-11",
+        title: "Email to business",
+        text: "Одностраничный сайт компании, занимающейся привлечением трафика. Сделан на HTML, CSS, JS, Figma.",
+        img: email_to_business,
+        githubLink: "https://github.com/vyacheslavweb/Email-to-business",
+        liveSiteLink: "https://vyacheslavweb.github.io/Email-to-business/",
+    },
+    {
+        id: "htmlCssJs-12",
+        title: "TurKomanda",
+        text: "Одностраничный сайт агенства по подбору туров. Сделан на HTML, CSS, Figma.",
+        img: tur_komanda,
+        githubLink: "https://github.com/vyacheslavweb/TurKomanda",
+        liveSiteLink: "https://vyacheslavweb.github.io/TurKomanda/",
+    },
 
     // react
     {
@@ -130,6 +166,26 @@ export const projectsList: IProject[] = [
         img: meals_app,
         githubLink: "https://github.com/vyacheslavweb/Meals-App",
         liveSiteLink: "https://vyacheslavweb.github.io/Meals-App/",
+    },
+    {
+        id: "react-4",
+        title: "PicVault",
+        text: "Фотохостинг для загрузки, хранения и просмотра изображений. Сделан на ReactJS, SASS, TypeScript, Vite.",
+        img: in_work,
+    },
+    {
+        id: "react-5",
+        title: "Recipes App",
+        text: "Одностраничный десктопный сайт-блог рецептов. Сделан на ReactJS, SASS, TypeScript, Vite, Pinia, Supabase.",
+        img: in_work,
+    },
+    {
+        id: "react-6",
+        title: "CRM",
+        text: "Десктопная CRM-система для управления заказами. Сделан на ReactJS, SASS, TypeScript, Vite, Supabase.",
+        img: crm,
+        githubLink: "https://github.com/vyacheslavweb/CRM-React",
+        liveSiteLink: "https://vyacheslavweb.github.io/CRM-React/",
     },
 
     // tildaWp
@@ -195,6 +251,27 @@ export const projectsList: IProject[] = [
         text: "Сайт строительной компании. Сделан на Tilda.",
         img: darex_house,
         liveSiteLink: "https://chereshniuk.tilda.ws/darex-house",
+    },
+    {
+        id: "tildaWp-7",
+        title: "Блеск161",
+        text: "Сайт клининговой компании. Сделан на Tilda.",
+        img: blesk161,
+        liveSiteLink: "https://chereshniuk.tilda.ws/blesk161",
+    },
+    {
+        id: "tildaWp-8",
+        title: "MegaMart",
+        text: "Десктопный сайт супер-маркета. Сделан на Tilda.",
+        img: megamart,
+        liveSiteLink: "https://chereshniuk.tilda.ws/megamart",
+    },
+    {
+        id: "tildaWp-9",
+        title: "Coca",
+        text: "Многостраничный сайт компании Coca. Сделан на Tilda.",
+        img: coca,
+        liveSiteLink: "https://chereshniuk.tilda.ws/coca",
     },
 
     // vibecoding
@@ -276,6 +353,28 @@ export const projectsList: IProject[] = [
         text: "Макет сайта по продаже английских книг. Сделан на Figma.",
         img: fabel_and_folio,
         liveSiteLink: "https://www.figma.com/make/LPoSidEUx0BLsVbgNmBgpg/English-Bookshop-Website-Template?code-node-id=0-6&p=f&t=9B5GoMLk23swjpm8-0&fullscreen=1",
+    },
+
+    {
+        id: "webDesign-10",
+        title: "Nordica Residence",
+        text: "Макет сайта по покупке недвижимости. Сделан на Figma.",
+        img: nordica_residence,
+        liveSiteLink: "https://www.figma.com/proto/ajACOCcZW5QJKtUTP1nvou/Nordica-Residence?node-id=1-15&p=f&t=ZwFEtwbSXuQM2uAk-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-11",
+        title: "Магазин суши и пицца",
+        text: "Макет сайта пиццерии. Сделан на Figma.",
+        img: magazin_sushi_pizza,
+        liveSiteLink: "https://www.figma.com/make/MIE4L7OuGzhtoT7Mr2Ebtk/Главная-страница-пиццерии?code-node-id=0-6&p=f&t=9QKPgAIRA80YZfym-0&fullscreen=1",
+    },
+    {
+        id: "webDesign-12",
+        title: "Танцы",
+        text: "Макет сайта кружка по танцам. Сделан на Figma.",
+        img: dances,
+        liveSiteLink: "https://www.figma.com/proto/f7WC735N3Blk3M1NxGBI2o/Танцы?node-id=3-2&p=f&t=n55ZFenZO9KExlJx-0&scaling=contain&content-scaling=fixed&page-id=0%3A1",
     },
 ];
 
