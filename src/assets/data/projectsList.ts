@@ -46,6 +46,11 @@ import crypto_maximum from "../img/MainPage/Projects/crypto_maximum.png";
 import lawyer from "../img/MainPage/Projects/lawyer.png";
 import simple from "../img/MainPage/Projects/simple.png";
 import rumtibet from "../img/MainPage/Projects/rumtibet.png";
+import panto from "../img/MainPage/Projects/panto.png";
+import cheffest from "../img/MainPage/Projects/cheffest.png";
+import gravity from "../img/MainPage/Projects/gravity.png";
+import sos from "../img/MainPage/Projects/sos.png";
+import coral from "../img/MainPage/Projects/coral.png";
 
 import in_work from "../img/MainPage/Projects/in_work.png";
 
@@ -170,6 +175,31 @@ export const projectsList: IProject[] = [
         img: rumtibet,
         githubLink: "https://github.com/vyacheslavweb/RumTibet",
         liveSiteLink: "https://vyacheslavweb.github.io/RumTibet/",
+    },
+
+    {
+        id: "htmlCssJs-16",
+        title: "Panto",
+        text: "Одностраничный десктопный сайт магазина мебели. Сделан на HTML, CSS, Figma.",
+        img: panto,
+        githubLink: "https://github.com/vyacheslavweb/Panto",
+        liveSiteLink: "https://vyacheslavweb.github.io/Panto",
+    },
+    {
+        id: "htmlCssJs-17",
+        title: "Cheffest",
+        text: "Одностраничный сайт фастфуд-ресторана. Сделан на HTML, CSS, Figma.",
+        img: cheffest,
+        githubLink: "https://github.com/vyacheslavweb/Cheffest",
+        liveSiteLink: "https://vyacheslavweb.github.io/Cheffest/",
+    },
+    {
+        id: "htmlCssJs-18",
+        title: "Gravity",
+        text: "Одностраничный десктопный сайт компании Gravity. Сделан на HTML, CSS, Figma.",
+        img: gravity,
+        githubLink: "https://github.com/vyacheslavweb/Gravity",
+        liveSiteLink: "https://vyacheslavweb.github.io/Gravity/",
     },
 
     // react
@@ -302,6 +332,27 @@ export const projectsList: IProject[] = [
         text: "Многостраничный сайт компании Coca. Сделан на Tilda.",
         img: coca,
         liveSiteLink: "https://chereshniuk.tilda.ws/coca",
+    },
+
+    {
+        id: "tildaWp-10",
+        title: "SOS",
+        text: "Одностраничный сайт игровой студии. Сделан на Tilda.",
+        img: sos,
+        liveSiteLink: "https://chereshniuk.tilda.ws/sos",
+    },
+    {
+        id: "tildaWp-11",
+        title: "Coral",
+        text: "Одностраничный сайт интернет-магазина. Сделан на Tilda.",
+        img: coral,
+        liveSiteLink: "https://chereshniuk.tilda.ws/coral",
+    },
+    {
+        id: "tildaWp-12",
+        title: "Rivo",
+        text: "Одностраничный сайт магазина одежды. Сделан на WordPress, Elementor.",
+        img: in_work,
     },
 
     // vibecoding

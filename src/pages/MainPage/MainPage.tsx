@@ -58,7 +58,7 @@ export const MainPage = () => {
                                 <img className="main-page-services__item-img" src={tick} alt="Галочка" />
                                 <img className="main-page-services__item-white-img" src={tick_white} alt="Галочка" />
                                 <h3 className="main-page-services__item-title">Верстка по макету</h3>
-                                <p className="main-page-services__item-text">Сверстаю сайт до 10 блоков по макету в Figma/PSD с адаптивом под мобильные устройства на HTML/CSS/JS.</p>
+                                <p className="main-page-services__item-text">Сверстаю сайт по макету в Figma/PSD с адаптивом под мобильные устройства на HTML/CSS/JS.</p>
                             </li>
                             <li className="main-page-services__item">
                                 <img className="main-page-services__item-img" src={tick} alt="Галочка" />
