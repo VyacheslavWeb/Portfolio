@@ -1,9 +1,12 @@
 import { projectsList } from "../../assets/data/projectsList";
+import { reviewsList } from "../../assets/data/reviewsList";
 import { Btn } from "../../components/Btn/Btn";
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import tick_white from "../../assets/img/MainPage/Services/tick_white.svg";
+import source from "../../assets/img/MainPage/Reviews/source.svg";
 import tick from "../../assets/img/MainPage/Services/tick.svg";
+import link from "../../assets/img/MainPage/Reviews/link.svg";
 import "./MainPage.css";
 
 export const MainPage = () => {
@@ -113,6 +116,36 @@ export const MainPage = () => {
                                     </Link>
                                     <div className="main-page-projects__item-content">
                                         <h3 className="main-page-projects__item-title">{project.title}</h3>
+                                    </div>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section className="main-page-reviews" id="reviews">
+                <div className="container">
+                    <div className="main-page-reviews__inner">
+                        <h2 className="main-page-reviews__title">Отзывы</h2>
+                        <ul className="main-page-reviews__list">
+                            {reviewsList.map(review => (
+                                <li className="main-page-reviews__item">
+                                    <div className="main-page-reviews__item-top">
+                                        <div className="main-page-reviews__item-customer">
+                                            <img className="main-page-reviews__item-customer-avatar" src={review.customer.avatar} alt={review.customer.name} />
+                                            <span className="main-page-reviews__item-customer-name">{review.customer.name}</span>
+                                        </div>
+                                        <p className="main-page-reviews__item-text">{review.text}</p>
+                                    </div>
+                                    <div className="main-page-reviews__item-bottom">
+                                        <span className="main-page-reviews__item-source">
+                                            <img src={source} alt="Источник" />
+                                            Источник: {review.orderSource}
+                                        </span>
+                                        <a className="main-page-reviews__item-link" href={review.orderLink} target="_blank">
+                                            <img src={link} alt="Ссылка" />
+                                            Посмотреть заказ
+                                        </a>
                                     </div>
                                 </li>
                             ))}

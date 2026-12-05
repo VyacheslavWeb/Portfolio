@@ -51,6 +51,8 @@ import cheffest from "../img/MainPage/Projects/cheffest.png";
 import gravity from "../img/MainPage/Projects/gravity.png";
 import sos from "../img/MainPage/Projects/sos.png";
 import coral from "../img/MainPage/Projects/coral.png";
+import all_for_investor from "../img/MainPage/Projects/all_for_investor.png";
+import todo_list from "../img/MainPage/Projects/todo_list.png";
 
 import in_work from "../img/MainPage/Projects/in_work.png";
 
@@ -228,15 +230,19 @@ export const projectsList: IProject[] = [
     },
     {
         id: "react-4",
-        title: "PicVault",
-        text: "Фотохостинг для загрузки, хранения и просмотра изображений. Сделан на ReactJS, SASS, TypeScript, Vite.",
-        img: in_work,
+        title: "Все для инвестора",
+        text: "Десктопный сервис с полезными функциями для инвесторов. Сделан на ReactJS, TypeScript, Vite, T-Invest API.",
+        img: all_for_investor,
+        githubLink: "https://github.com/vyacheslavweb/All-For-Investor",
+        liveSiteLink: "https://vyacheslavweb.github.io/All-For-Investor/",
     },
     {
         id: "react-5",
-        title: "Recipes App",
-        text: "Одностраничный десктопный сайт-блог рецептов. Сделан на ReactJS, SASS, TypeScript, Vite, Pinia, Supabase.",
-        img: in_work,
+        title: "ToDo List",
+        text: "Десктопный сервис для ведения задач. Сделан на ReactJS, SASS, TypeScript, Vite, Supabase.",
+        img: todo_list,
+        githubLink: "https://github.com/vyacheslavweb/Todo-List",
+        liveSiteLink: "https://vyacheslavweb.github.io/Todo-List/",
     },
     {
         id: "react-6",

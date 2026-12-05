@@ -245,6 +245,78 @@
     color: #fff;
 }
 
+/* Reviews */
+.main-page-reviews__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.main-page-reviews__title {
+    font-size: 40px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.main-page-reviews__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: stretch;
+    gap: 24px;
+}
+
+.main-page-reviews__item {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.05);
+    box-shadow: 0px 0px 50px 0px rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.main-page-reviews__item-top, .main-page-reviews__item-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.main-page-reviews__item-customer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.main-page-reviews__item-customer-avatar {
+    width: 52px;
+    height: 52px;
+}
+
+.main-page-reviews__item-customer-name {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.main-page-reviews__item-text {
+    font-size: 20px;
+}
+
+.main-page-reviews__item-bottom {
+    gap: 16px;
+}
+
+.main-page-reviews__item-source, .main-page-reviews__item-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.main-page-reviews__item-link {
+    color: #FA6E00 !important;
+}
+
 @media (max-width: 1200px) {
     .main-page-services__list {
         gap: 16px;
@@ -299,15 +371,31 @@
         font-size: 18px;
         margin-bottom: 40px;
     }
+
+    .main-page-reviews__list {
+        gap: 16px;
+    }
+
+    .main-page-reviews__item {
+        padding: 20px;
+    }
+
+    .main-page-reviews__item-customer-name {
+        font-size: 22px;
+    }
+
+    .main-page-reviews__item-text, .main-page-reviews__item-source, .main-page-reviews__item-link {
+        font-size: 18px;
+    }
 }
 
 @media (max-width: 960px) {
-    .main-page-services__list {
+    .main-page-services__list, .main-page-projects__list {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .main-page-projects__list {
-        grid-template-columns: repeat(2, 1fr);
+    .main-page-reviews__list {
+        grid-template-columns: 1fr;
     }
 }
 
@@ -507,5 +595,18 @@
     .main-page-projects__tab {
         width: 100%;
         text-align: center;
+    }
+
+    .main-page-reviews__item {
+        padding: 14px;
+        gap: 20px;
+    }
+
+    .main-page-reviews__item-bottom {
+        gap: 8px;
+    }
+
+    .main-page-reviews__item-text, .main-page-reviews__item-source, .main-page-reviews__item-link {
+        font-size: 16px;
     }
 }

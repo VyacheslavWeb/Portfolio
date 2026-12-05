@@ -11,22 +11,25 @@ export const Header = () => {
 
                     <nav className="header__nav">
                         <ul className="header__list">
-                            <li className={`header__item ${window.location.pathname === "/" ? "current" : ""}`}>
+                            <li className={`header__item ${window.location.pathname === "/Portfolio/" ? "current" : ""}`}>
                                 <a href="/Portfolio/#hero">Главная</a>
                             </li>
-                            <li className={`header__item ${window.location.pathname === "/#services" ? "current" : ""}`}>
+                            <li className={`header__item ${window.location.pathname === "/Portfolio/#services" ? "current" : ""}`}>
                                 <a href="/Portfolio/#services">Услуги</a>
                             </li>
-                            <li className={`header__item ${window.location.pathname === "/#projects" ? "current" : ""}`}>
+                            <li className={`header__item ${window.location.pathname === "/Portfolio/#projects" ? "current" : ""}`}>
                                 <a href="/Portfolio/#projects">Проекты</a>
                             </li>
-                            <li className={`header__item ${window.location.pathname === "/#contacts" ? "current" : ""}`}>
+                            <li className={`header__item ${window.location.pathname === "/Portfolio/#reviews" ? "current" : ""}`}>
+                                <a href="/Portfolio/#reviews">Отзывы</a>
+                            </li>
+                            <li className={`header__item ${window.location.pathname === "/Portfolio/#contacts" ? "current" : ""}`}>
                                 <a href="/Portfolio/#contacts">Контакты</a>
                             </li>
                         </ul>
                     </nav>
 
-                    <Btn text="Позвонить мне" link="tel:+79130846472" target="" />
+                    <Btn text="Позвонить" link="tel:+79130846472" target="" />
                 </div>
             </div>
         </header>

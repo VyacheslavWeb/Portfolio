@@ -26,9 +26,10 @@
 
 .header__item > a {
     font-weight: 700 !important;
+    transition: all 0.3s ease-in-out;
 }
 
-.header__item.current > a {
+.header__item > a:hover, .header__item.current > a {
     color: #FD6F00;
 }
 
