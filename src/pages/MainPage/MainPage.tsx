@@ -1,8 +1,8 @@
-import { projectsList } from "../../assets/data/projectsList";
+import { projectsList, type IProject } from "../../assets/data/projectsList";
 import { reviewsList } from "../../assets/data/reviewsList";
 import { Btn } from "../../components/Btn/Btn";
 import { Link } from "react-router-dom";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import tick_white from "../../assets/img/MainPage/Services/tick_white.svg";
 import source from "../../assets/img/MainPage/Reviews/source.svg";
 import tick from "../../assets/img/MainPage/Services/tick.svg";
@@ -11,6 +11,9 @@ import "./MainPage.css";
 
 export const MainPage = () => {
     const [projectTab, setProjectTab] = useState<"htmlCssJs" | "react" | "tildaWp" | "vibecoding" | "webDesign">("htmlCssJs");
+    const [currentProjects, setCurrentProjects] = useState<IProject[]>([]);
+
+    useEffect(() => setCurrentProjects(projectsList.filter(project => project.id.includes(projectTab))), [projectTab]);
 
     return (
         <div className="main-page">
@@ -110,7 +113,7 @@ export const MainPage = () => {
                             <li className={`main-page-projects__tab ${projectTab === "webDesign" ? "current" : ""}`} onClick={() => setProjectTab("webDesign")}>Веб-Дизайн</li>
                         </ul>
                         <ul className="main-page-projects__list">
-                            {projectsList.filter(project => project.id.includes(projectTab)).map(project => (
+                            {currentProjects.filter(project => project.id.includes(projectTab)).map(project => (
                                 <li className="main-page-projects__item">
                                     {project.hasLables && (
                                         <ul className="main-page-projects__item-labels">

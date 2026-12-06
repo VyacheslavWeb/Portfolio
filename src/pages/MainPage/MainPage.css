@@ -277,6 +277,9 @@
 .main-page-projects__item-label-real {
     background-color: #FD6F00;
 }
+.main-page-projects__item-label-multipages {
+    background-color: #7ee045;
+}
 
 /* Reviews */
 .main-page-reviews__inner {

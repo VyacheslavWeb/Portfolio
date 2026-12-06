@@ -222,6 +222,8 @@ export const projectsList: IProject[] = [
         img: vk_marusya,
         githubLink: "https://github.com/vyacheslavweb/VK-Marusya",
         liveSiteLink: "https://vyacheslavweb.github.io/VK-Marusya/",
+        hasLables: true,
+        multipages: true,
     },
     {
         id: "react-2",
@@ -262,6 +264,8 @@ export const projectsList: IProject[] = [
         img: crm,
         githubLink: "https://github.com/vyacheslavweb/CRM-React",
         liveSiteLink: "https://vyacheslavweb.github.io/CRM-React/",
+        hasLables: true,
+        multipages: true,
     },
 
     // tildaWp
@@ -271,6 +275,8 @@ export const projectsList: IProject[] = [
         text: "Многостраничный сайт компании Amberkava. Сделан на WordPress, Elementor.",
         img: amberkava,
         liveSiteLink: "https://amberkava.22web.org/wp/",
+        hasLables: true,
+        multipages: true,
     },
     {
         id: "tildaWp-2",
@@ -292,6 +298,8 @@ export const projectsList: IProject[] = [
         text: "Многостраничный сайт магазина одежды и аксессуаров. Сделан на WordPress, WooCommerce.",
         img: super_print,
         liveSiteLink: "https://adamchereshniuk.byethost4.com/?i=1",
+        hasLables: true,
+        multipages: true,
     },
     {
         id: "tildaWp-5",
@@ -313,6 +321,8 @@ export const projectsList: IProject[] = [
         text: "Десктопный сайт вет-клиники. Сделан на Tilda.",
         img: lapkivet,
         liveSiteLink: "https://chereshniuk.tilda.ws/lapkivet",
+        hasLables: true,
+        multipages: true,
     },
     {
         id: "tildaWp-8",
@@ -348,6 +358,8 @@ export const projectsList: IProject[] = [
         text: "Многостраничный сайт компании Coca. Сделан на Tilda.",
         img: coca,
         liveSiteLink: "https://chereshniuk.tilda.ws/coca",
+        hasLables: true,
+        multipages: true,
     },
     {
         id: "tildaWp-13",
@@ -393,6 +405,8 @@ export const projectsList: IProject[] = [
         text: "Макет сайта кофейни. Сделан в Figma.",
         img: morrow,
         liveSiteLink: "https://www.figma.com/make/Zx3wlVkOdV7gCGmxZGPtsK/Coffee-Shop-Website-Template?p=f&t=Ft3KgKC8mbiZAvsZ-0&fullscreen=1",
+        hasLables: true,
+        multipages: true,
     },
     {
         id: "webDesign-2",
@@ -494,7 +508,7 @@ export const projectsList: IProject[] = [
     },
 ];
 
-interface IProject {
+export interface IProject {
     id: string,
     title: string,
     text: string,
