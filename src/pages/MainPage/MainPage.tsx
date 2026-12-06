@@ -101,6 +101,7 @@ export const MainPage = () => {
                 <div className="container">
                     <div className="main-page-projects__inner">
                         <h2 className="main-page-projects__title">Проекты</h2>
+                        <p className="main-page-projects__text">Большинство проектов адаптированы под мобильные устройства, но у некоторых адаптива нет</p>
                         <ul className="main-page-projects__tabs">
                             <li className={`main-page-projects__tab ${projectTab === "htmlCssJs" ? "current" : ""}`} onClick={() => setProjectTab("htmlCssJs")}>Верстка</li>
                             <li className={`main-page-projects__tab ${projectTab === "react" ? "current" : ""}`} onClick={() => setProjectTab("react")}>React</li>
@@ -111,6 +112,13 @@ export const MainPage = () => {
                         <ul className="main-page-projects__list">
                             {projectsList.filter(project => project.id.includes(projectTab)).map(project => (
                                 <li className="main-page-projects__item">
+                                    {project.hasLables && (
+                                        <ul className="main-page-projects__item-labels">
+                                            {project.real && <li className="main-page-projects__item-label main-page-projects__item-label-real">Реальный проект</li>}
+                                            {project.team && <li className="main-page-projects__item-label main-page-projects__item-label-team">Командный проект</li>}
+                                            {project.multipages && <li className="main-page-projects__item-label main-page-projects__item-label-multipages">Многостраничный сайт</li>}
+                                        </ul>
+                                    )}
                                     <Link className="main-page-projects__item-link" to={`/Portfolio/projects/${project.id}`}>
                                         <img className="main-page-projects__item-img" src={project.img} alt={project.title} />
                                     </Link>

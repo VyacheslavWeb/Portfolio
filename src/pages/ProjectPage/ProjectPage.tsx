@@ -6,6 +6,7 @@ import "./ProjectPage.css";
 export const ProjectPage = () => {
     const { id } = useParams();
     const project = projectsList.find(project => project.id === id);
+    document.title = `Проект ${project?.title}`;
 
     return (
         <div className="project-page">

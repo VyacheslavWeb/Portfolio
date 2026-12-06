@@ -186,6 +186,18 @@
     color: #fff;
 }
 
+.main-page-projects__text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    color: #FD6F00;
+    width: 100%;
+    font-size: 16px;
+    margin: -30px 0 0;
+}
+
 .main-page-projects__tabs {
     display: flex;
     justify-content: center;
@@ -218,6 +230,7 @@
 }
 
 .main-page-projects__item {
+    position: relative;
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -243,6 +256,26 @@
     font-weight: 700;
     line-height: 160%;
     color: #fff;
+}
+
+.main-page-projects__item-labels {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.main-page-projects__item-label {
+    padding: 4px 16px;
+    border-radius: 999px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.main-page-projects__item-label-real {
+    background-color: #FD6F00;
 }
 
 /* Reviews */
@@ -394,6 +427,10 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .main-page-projects__text {
+        align-items: flex-start;
+    }
+
     .main-page-reviews__list {
         grid-template-columns: 1fr;
     }
@@ -539,6 +576,11 @@
         gap: 32px;
     }
 
+    .main-page-projects__text {
+        margin: -10px 0 0;
+        font-size: 14px;
+    }
+
     .main-page-projects__tab {
         font-size: 14px;
         padding: 16px 32px;
@@ -590,6 +632,7 @@
     .main-page-projects__tabs {
         flex-direction: column;
         gap: 12px;
+        width: 100%;
     }
 
     .main-page-projects__tab {

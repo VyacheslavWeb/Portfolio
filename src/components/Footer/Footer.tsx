@@ -9,7 +9,7 @@ export const Footer = () => {
         <footer className="footer" id="contacts">
             <div className="container">
                 <div className="footer__inner">
-                    <NavLink className="header__logo" to="/Portfolio/">Freelancer Portfolio</NavLink>
+                    <NavLink className="header__logo" to="/Portfolio/">Portfolio</NavLink>
 
                     <nav className="footer__nav">
                         <ul className="header__list">

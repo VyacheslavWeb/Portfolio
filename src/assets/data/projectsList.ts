@@ -53,6 +53,7 @@ import sos from "../img/MainPage/Projects/sos.png";
 import coral from "../img/MainPage/Projects/coral.png";
 import all_for_investor from "../img/MainPage/Projects/all_for_investor.png";
 import todo_list from "../img/MainPage/Projects/todo_list.png";
+import go_trip from "../img/MainPage/Projects/go_trip.png";
 
 import in_work from "../img/MainPage/Projects/in_work.png";
 
@@ -201,6 +202,16 @@ export const projectsList: IProject[] = [
         img: gravity,
         githubLink: "https://github.com/vyacheslavweb/Gravity",
         liveSiteLink: "https://vyacheslavweb.github.io/Gravity/",
+    },
+    {
+        id: "htmlCssJs-19",
+        title: "GoTrip",
+        text: "Одностраничный десктопный сайт турагенства. Сделан на HTML, CSS, Figma.",
+        img: go_trip,
+        githubLink: "https://github.com/vyacheslavweb/GoTrip",
+        liveSiteLink: "https://vyacheslavweb.github.io/GoTrip/",
+        hasLables: true,
+        real: true,
     },
 
     // react
@@ -490,7 +501,8 @@ interface IProject {
     img: string,
     githubLink?: string,
     liveSiteLink?: string,
-    real?: string,
-    team?: string,
-    multipages?: string,
+    hasLables?: boolean,
+    real?: boolean,
+    team?: boolean,
+    multipages?: boolean,
 };

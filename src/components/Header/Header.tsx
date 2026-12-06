@@ -7,7 +7,7 @@ export const Header = () => {
         <header className="header">
             <div className="container">
                 <div className="header__inner">
-                    <NavLink className="header__logo" to="/Portfolio/">Freelancer Portfolio</NavLink>
+                    <NavLink className="header__logo" to="/Portfolio/">Portfolio</NavLink>
 
                     <nav className="header__nav">
                         <ul className="header__list">
