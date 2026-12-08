@@ -10,7 +10,7 @@ import link from "../../assets/img/MainPage/Reviews/link.svg";
 import "./MainPage.css";
 
 export const MainPage = () => {
-    const [projectTab, setProjectTab] = useState<"htmlCssJs" | "react" | "tildaWp" | "vibecoding" | "webDesign">("htmlCssJs");
+    const [projectTab, setProjectTab] = useState<"htmlCssJs" | "react" | "tildaWp" | "turnkeySites" | "vibecoding" | "webDesign">("htmlCssJs");
     const [currentProjects, setCurrentProjects] = useState<IProject[]>([]);
 
     useEffect(() => setCurrentProjects(projectsList.filter(project => project.id.includes(projectTab))), [projectTab]);
@@ -108,7 +108,8 @@ export const MainPage = () => {
                         <ul className="main-page-projects__tabs">
                             <li className={`main-page-projects__tab ${projectTab === "htmlCssJs" ? "current" : ""}`} onClick={() => setProjectTab("htmlCssJs")}>Верстка</li>
                             <li className={`main-page-projects__tab ${projectTab === "react" ? "current" : ""}`} onClick={() => setProjectTab("react")}>React</li>
-                            <li className={`main-page-projects__tab ${projectTab === "tildaWp" ? "current" : ""}`} onClick={() => setProjectTab("tildaWp")}>Tilda/WordPress</li>
+                            <li className={`main-page-projects__tab ${projectTab === "tildaWp" ? "current" : ""}`} onClick={() => setProjectTab("tildaWp")}>Tilda/WP</li>
+                            <li className={`main-page-projects__tab ${projectTab === "turnkeySites" ? "current" : ""}`} onClick={() => setProjectTab("turnkeySites")}>Сайты под ключ</li>
                             <li className={`main-page-projects__tab ${projectTab === "vibecoding" ? "current" : ""}`} onClick={() => setProjectTab("vibecoding")}>Вайбкодинг (ИИ)</li>
                             <li className={`main-page-projects__tab ${projectTab === "webDesign" ? "current" : ""}`} onClick={() => setProjectTab("webDesign")}>Веб-Дизайн</li>
                         </ul>

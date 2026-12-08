@@ -353,7 +353,7 @@
     color: #FA6E00 !important;
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1240px) {
     .main-page-services__list {
         gap: 16px;
     }

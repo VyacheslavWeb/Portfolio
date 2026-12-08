@@ -41,7 +41,6 @@ import nordica_residence from "../img/MainPage/Projects/nordica_residence.png";
 import magazin_sushi_pizza from "../img/MainPage/Projects/magazin_sushi_pizza.png";
 import dances from "../img/MainPage/Projects/dances.png";
 import engineer_center from "../img/MainPage/Projects/engineer_center.png";
-import stroyces from "../img/MainPage/Projects/stroyces.png";
 import crypto_maximum from "../img/MainPage/Projects/crypto_maximum.png";
 import lawyer from "../img/MainPage/Projects/lawyer.png";
 import simple from "../img/MainPage/Projects/simple.png";
@@ -55,8 +54,9 @@ import all_for_investor from "../img/MainPage/Projects/all_for_investor.png";
 import todo_list from "../img/MainPage/Projects/todo_list.png";
 import go_trip from "../img/MainPage/Projects/go_trip.png";
 import lagoona from "../img/MainPage/Projects/lagoona.png";
-import visualizator_portfolio from "../img/MainPage/Projects/visualizator_portfolio.png";
+// import visualizator_portfolio from "../img/MainPage/Projects/visualizator_portfolio.png";
 import rich_play from "../img/MainPage/Projects/rich_play.png";
+import landing_tours from "../img/MainPage/Projects/landing_tours.png";
 
 import in_work from "../img/MainPage/Projects/in_work.png";
 
@@ -393,6 +393,15 @@ export const projectsList: IProject[] = [
         img: in_work,
     },
 
+    // turnkeySites
+    {
+        id: "turnkeySites-1",
+        title: "3D-Портфолио",
+        text: "Сайт-портфолио 3D-дизайнера.",
+        img: in_work,
+        // liveSiteLink: "https://www.figma.com/make/8aXoBCXt1H9BDkET53PvD3/Портфолио-3D-визуализатора?code-node-id=0-6&p=f&t=TlFsGFFVi62eFVKU-0&fullscreen=1",
+    },
+
     // vibecoding
     {
         id: "vibecoding-1",
@@ -512,10 +521,10 @@ export const projectsList: IProject[] = [
     },
     {
         id: "webDesign-14",
-        title: "СТРОЙКЭС",
-        text: "Макет первого экрана сайта строительной компании. Сделан на Figma.",
-        img: stroyces,
-        liveSiteLink: "https://www.figma.com/proto/Ts8KAO5xF1ZO8smAMlMHsu/СТРОЙКЭС?node-id=1-2&p=f&t=cAXNIWiBmkORG63q-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+        title: "Лендинг Туры",
+        text: "Макет сайта туристической компании. Сделан в Figma.",
+        img: landing_tours,
+        liveSiteLink: "https://www.figma.com/proto/vq0N8d6mNjBC25rsykLnuF/Лендинг-Туры?node-id=1-4&p=f&t=iqYZphgd3GcHqOMN-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
     },
     {
         id: "webDesign-15",
@@ -523,13 +532,6 @@ export const projectsList: IProject[] = [
         text: "Макет первого экрана сайта криптовалютной компании. Сделан на Figma.",
         img: crypto_maximum,
         liveSiteLink: "https://www.figma.com/proto/kZhO2r5SFMxJbusolzQTVC/Crypto?node-id=2-3&p=f&t=HTx0GojSHDxnQNTJ-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
-    },
-    {
-        id: "webDesign-15",
-        title: "3D-Портфолио",
-        text: "Макет сайта-портфолио 3D-дизайнера. Сделан в Figma.",
-        img: visualizator_portfolio,
-        liveSiteLink: "https://www.figma.com/make/8aXoBCXt1H9BDkET53PvD3/Портфолио-3D-визуализатора?code-node-id=0-6&p=f&t=TlFsGFFVi62eFVKU-0&fullscreen=1",
     },
 ];
 
