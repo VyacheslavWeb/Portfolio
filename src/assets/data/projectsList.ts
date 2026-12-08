@@ -54,6 +54,9 @@ import coral from "../img/MainPage/Projects/coral.png";
 import all_for_investor from "../img/MainPage/Projects/all_for_investor.png";
 import todo_list from "../img/MainPage/Projects/todo_list.png";
 import go_trip from "../img/MainPage/Projects/go_trip.png";
+import lagoona from "../img/MainPage/Projects/lagoona.png";
+import visualizator_portfolio from "../img/MainPage/Projects/visualizator_portfolio.png";
+import rich_play from "../img/MainPage/Projects/rich_play.png";
 
 import in_work from "../img/MainPage/Projects/in_work.png";
 
@@ -212,6 +215,14 @@ export const projectsList: IProject[] = [
         liveSiteLink: "https://vyacheslavweb.github.io/GoTrip/",
         hasLables: true,
         real: true,
+    },
+    {
+        id: "htmlCssJs-20",
+        title: "Lagoona",
+        text: "Одностраничный сайт туристической компании Lagoona. Сделан на HTML, CSS, Figma.",
+        img: lagoona,
+        githubLink: "https://github.com/vyacheslavweb/Lagoona",
+        liveSiteLink: "https://vyacheslavweb.github.io/Lagoona/",
     },
 
     // react
@@ -397,6 +408,13 @@ export const projectsList: IProject[] = [
         img: english_man,
         liveSiteLink: "https://language-school-site.poehali.ws/",
     },
+    {
+        id: "vibecoding-3",
+        title: "RichPlay",
+        text: "Одностраничный интернет-магазин игрушек. Сделан на bobro.io.",
+        img: rich_play,
+        liveSiteLink: "https://project-6bhsd04kwj.bobr0.site/",
+    },
 
     // webDesign
     {
@@ -505,6 +523,13 @@ export const projectsList: IProject[] = [
         text: "Макет первого экрана сайта криптовалютной компании. Сделан на Figma.",
         img: crypto_maximum,
         liveSiteLink: "https://www.figma.com/proto/kZhO2r5SFMxJbusolzQTVC/Crypto?node-id=2-3&p=f&t=HTx0GojSHDxnQNTJ-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+    },
+    {
+        id: "webDesign-15",
+        title: "3D-Портфолио",
+        text: "Макет сайта-портфолио 3D-дизайнера. Сделан в Figma.",
+        img: visualizator_portfolio,
+        liveSiteLink: "https://www.figma.com/make/8aXoBCXt1H9BDkET53PvD3/Портфолио-3D-визуализатора?code-node-id=0-6&p=f&t=TlFsGFFVi62eFVKU-0&fullscreen=1",
     },
 ];
 
