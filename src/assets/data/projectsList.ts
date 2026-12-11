@@ -57,6 +57,8 @@ import lagoona from "../img/MainPage/Projects/lagoona.png";
 // import visualizator_portfolio from "../img/MainPage/Projects/visualizator_portfolio.png";
 import rich_play from "../img/MainPage/Projects/rich_play.png";
 import landing_tours from "../img/MainPage/Projects/landing_tours.png";
+import cars from "../img/MainPage/Projects/cars.png";
+import pravo_partner from "../img/MainPage/Projects/pravo_partner.png";
 
 import in_work from "../img/MainPage/Projects/in_work.png";
 
@@ -223,6 +225,14 @@ export const projectsList: IProject[] = [
         img: lagoona,
         githubLink: "https://github.com/vyacheslavweb/Lagoona",
         liveSiteLink: "https://vyacheslavweb.github.io/Lagoona/",
+    },
+    {
+        id: "htmlCssJs-21",
+        title: "Cars",
+        text: "Одностраничный десктопный сайт автодиллера. Сделан на HTML, CSS, Figma.",
+        img: cars,
+        githubLink: "https://github.com/vyacheslavweb/Cars",
+        liveSiteLink: "https://vyacheslavweb.github.io/Cars/",
     },
 
     // react
@@ -423,6 +433,13 @@ export const projectsList: IProject[] = [
         text: "Одностраничный интернет-магазин игрушек. Сделан на bobro.io.",
         img: rich_play,
         liveSiteLink: "https://project-6bhsd04kwj.bobr0.site/",
+    },
+    {
+        id: "vibecoding-4",
+        title: "ПравоПартнёр",
+        text: "Одностраничный сайт юридической компании ПравоПартнёр. Сделан на AI-конструкторе от Bitrix24.",
+        img: pravo_partner,
+        liveSiteLink: "https://pravo-partner.bitrix24site.ru/",
     },
 
     // webDesign
