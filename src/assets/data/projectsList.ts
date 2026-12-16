@@ -59,6 +59,9 @@ import rich_play from "../img/MainPage/Projects/rich_play.png";
 import landing_tours from "../img/MainPage/Projects/landing_tours.png";
 import cars from "../img/MainPage/Projects/cars.png";
 import pravo_partner from "../img/MainPage/Projects/pravo_partner.png";
+import goodAuto from "../img/MainPage/Projects/goodAuto.png";
+import fosAgro from "../img/MainPage/Projects/fosAgro.png";
+import bakaeva_elina from "../img/MainPage/Projects/bakaeva_elina.png";
 
 import in_work from "../img/MainPage/Projects/in_work.png";
 
@@ -411,7 +414,16 @@ export const projectsList: IProject[] = [
         img: in_work,
         // liveSiteLink: "https://www.figma.com/make/8aXoBCXt1H9BDkET53PvD3/Портфолио-3D-визуализатора?code-node-id=0-6&p=f&t=TlFsGFFVi62eFVKU-0&fullscreen=1",
     },
-
+    {
+        id: "turnkeySites-2",
+        title: "Элина Бакаева",
+        text: "Сайт-визитка Project-менеджера.",
+        img: bakaeva_elina,
+        liveSiteLink: "https://bakaevaelina.vercel.app/",
+        hasLables: true,
+        real: true,
+    },
+    
     // vibecoding
     {
         id: "vibecoding-1",
@@ -440,6 +452,20 @@ export const projectsList: IProject[] = [
         text: "Одностраничный сайт юридической компании ПравоПартнёр. Сделан на AI-конструкторе от Bitrix24.",
         img: pravo_partner,
         liveSiteLink: "https://pravo-partner.bitrix24site.ru/",
+    },
+    {
+        id: "vibecoding-5",
+        title: "GoodAuto",
+        text: "Одностраничный сайт автосервиса GoodAuto. Сделан на Host AI.",
+        img: goodAuto,
+        liveSiteLink: "https://site-39026.host-ai.pro/",
+    },
+    {
+        id: "vibecoding-6",
+        title: "ФосАгро",
+        text: "Одностраничный сайт производителя удобрений ФосАгро. Сделан на Umi.",
+        img: fosAgro,
+        liveSiteLink: "https://site-4fce22a.1c-umi.ru/?reload=1797393679225",
     },
 
     // webDesign
