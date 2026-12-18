@@ -62,6 +62,7 @@ import pravo_partner from "../img/MainPage/Projects/pravo_partner.png";
 import goodAuto from "../img/MainPage/Projects/goodAuto.png";
 import fosAgro from "../img/MainPage/Projects/fosAgro.png";
 import bakaeva_elina from "../img/MainPage/Projects/bakaeva_elina.png";
+import visualizator_portfolio from "../img/MainPage/Projects/visualizator_portfolio.png";
 
 import in_work from "../img/MainPage/Projects/in_work.png";
 
@@ -411,8 +412,9 @@ export const projectsList: IProject[] = [
         id: "turnkeySites-1",
         title: "3D-Портфолио",
         text: "Сайт-портфолио 3D-дизайнера.",
-        img: in_work,
-        // liveSiteLink: "https://www.figma.com/make/8aXoBCXt1H9BDkET53PvD3/Портфолио-3D-визуализатора?code-node-id=0-6&p=f&t=TlFsGFFVi62eFVKU-0&fullscreen=1",
+        img: visualizator_portfolio,
+        githubLink: "https://github.com/VyacheslavWeb/VisualizatorPortfolio",
+        liveSiteLink: "https://vyacheslavweb.github.io/VisualizatorPortfolio/",
     },
     {
         id: "turnkeySites-2",

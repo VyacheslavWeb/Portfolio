@@ -156,7 +156,7 @@ export const MainPage = () => {
                                         </span>
                                         <a className="main-page-reviews__item-link" href={review.orderLink} target="_blank">
                                             <img src={link} alt="Ссылка" />
-                                            Посмотреть заказ
+                                            Посмотреть отзыв
                                         </a>
                                     </div>
                                 </li>

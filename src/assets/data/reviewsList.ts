@@ -1,5 +1,7 @@
 import no_avatar from "../img/MainPage/Reviews/no_avatar.svg";
 
+const kworkProfileLink = "https://kwork.ru/user/vyacheslav2004cher";
+
 export const reviewsList: IReview[] = [
     {
         id: 1,
@@ -9,7 +11,17 @@ export const reviewsList: IReview[] = [
             name: "ddy0",
         },
         orderSource: "Kwork",
-        orderLink: "https://kwork.ru/track?id=65960018",
+        orderLink: kworkProfileLink,
+    },
+    {
+        id: 2,
+        text: `Была задача - реализовать сайт для РМ (полный текст отзыва в профиле)`,
+        customer: {
+            avatar: no_avatar,
+            name: "Элина Бакаева",
+        },
+        orderSource: "Kwork",
+        orderLink: kworkProfileLink,
     },
 ];
 
